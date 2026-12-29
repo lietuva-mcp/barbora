@@ -1,0 +1,63 @@
+{
+  "name": "@lietuva-mcp/barbora",
+  "version": "0.1.0",
+  "description": "Barbora.lt for Claude and any MCP client: search the Lithuanian online grocery store's products as an anonymous visitor, politely paced. Zero dependencies.",
+  "type": "module",
+  "imports": {
+    "#*": "./src/*.ts"
+  },
+  "license": "MIT",
+  "bin": {
+    "barbora-mcp": "dist/main.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "packageManager": "pnpm@11.6.0",
+  "scripts": {
+    "dev": "node src/main.ts",
+    "build": "tsc --noEmit && tsup",
+    "prepublishOnly": "npm run lint && npm test && npm run build",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test \"src/**/*.test.ts\"",
+    "format": "biome check --write",
+    "lint": "biome check"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.5.15",
+    "@types/node": "^24.0.0",
+    "tsup": "^8.4.0",
+    "typescript": "7.0.2"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lietuva-mcp/barbora.git"
+  },
+  "homepage": "https://github.com/lietuva-mcp/barbora",
+  "bugs": {
+    "url": "https://github.com/lietuva-mcp/barbora/issues"
+  },
+  "keywords": [
+    "barbora",
+    "lithuania",
+    "groceries",
+    "shopping",
+    "mcp",
+    "model-context-protocol",
+    "claude"
+  ],
+  "lietuva": {
+    "domain": "barbora.lt",
+    "title": "Barbora.lt",
+    "kind": "Online grocery store",
+    "summary": "Search groceries with regular, loyalty and unit price, offers and stock.",
+    "description": "Search Barbora.lt groceries: regular price, price with the AČIŪ loyalty card, price per kilogram or litre, multi-buy offers, whether it is in stock, and a link to the product.",
+    "tags": [
+      "e-commerce"
+    ],
+    "dataLicence": null
+  }
+}
