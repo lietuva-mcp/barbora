@@ -1,0 +1,23 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.lietuva-mcp/barbora",
+  "title": "Barbora.lt",
+  "description": "Search Barbora.lt groceries: regular, loyalty and unit price, offers and stock.",
+  "websiteUrl": "https://lietuva.dev/mcp/barbora",
+  "repository": {
+    "url": "https://github.com/lietuva-mcp/barbora",
+    "source": "github"
+  },
+  "version": "0.1.1",
+  "packages": [
+    {
+      "registryType": "npm",
+      "registryBaseUrl": "https://registry.npmjs.org",
+      "identifier": "@lietuva-mcp/barbora",
+      "version": "0.1.1",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
