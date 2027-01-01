@@ -7,6 +7,8 @@ online grocery store's public search the way an anonymous visitor would.
 
 Zero dependencies: Node's own `fetch`, and nothing else.
 
+**Lietuviškai:** Barbora.lt prekių paieška: įprasta kaina, kaina su AČIŪ kortele, kaina už kilogramą ar litrą, akcijos perkant kelis vienetus, ar prekė yra sandėlyje, ir nuoroda į ją. Kaip įsidiegti: [lietuva.dev/lt/mcp/barbora](https://lietuva.dev/lt/mcp/barbora).
+
 ---
 
 ## What it can do
